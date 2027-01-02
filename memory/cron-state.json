@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2027-01-02T14:41:59Z",
-    "last_status": "dispatched",
-    "last_failed": "2027-01-01T12:01:56Z",
-    "total_runs": 87,
+    "last_status": "failed",
+    "last_failed": "2027-01-02T14:42:41Z",
+    "total_runs": 88,
     "total_successes": 0,
-    "total_failures": 87,
-    "consecutive_failures": 87,
+    "total_failures": 88,
+    "consecutive_failures": 88,
     "success_rate": 0,
     "last_error": "},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":402,\"result\":\"API Error: 402 This request requires mor"
   }
